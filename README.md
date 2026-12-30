@@ -2,13 +2,18 @@
 
 ## Hey, I'm Gaurvit 👋
 
-👨‍💻 Software Engineer based in London, previously building an AI platform for large-scale ML training.  
+👨‍💻 ML Engineer based in London, previously worked on building AI platform for large-scale ML training at Adobe.  
 🎓 MSc in Advanced Computing from Imperial College London.
 
-I'm fascinated by distributed systems, machine learning and everything in between.
+<!-- I'm fascinated by distributed systems, machine learning and everything in between.
 I like digging into how things work under the hood, whether that's getting
 thousands of machines to work together or figuring out how to squeeze more
-performance out of a neural network.
+performance out of a neural network. -->
+
+I'm particularly interested in machine learning, distributed systems and
+the intersection of the two. I enjoy understanding how things work under
+the hood, from the design of distributed computing systems to the mechanics
+of training and running neural networks efficiently.
 
 🌱 Currently exploring LLM inference, agentic systems and GPU computing.
 
